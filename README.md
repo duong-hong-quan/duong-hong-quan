@@ -7,7 +7,7 @@
 <p align="center">
 Senior Solutions Engineer @ CellphoneS · AI & Machine Learning Engineer · ERP & Distributed Systems<br />
 Ho Chi Minh City, Viet Nam<br />
-<a href="https://hongquan.dev">hongquan.dev</a>
+<a href="https://hongquan-dev.vercel.app">hongquan-dev.vercel.app</a>
 </p>
 
 <p align="center">
@@ -118,7 +118,7 @@ https://fsb.edu.vn/
 
 | | |
 | --- | --- |
-| 🌐 Portfolio | [hongquan.dev](https://hongquan.dev) |
+| 🌐 Portfolio | [hongquan-dev.vercel.app](https://hongquan-dev.vercel.app) |
 | 💼 LinkedIn | [linkedin.com/in/hongquan0312](https://www.linkedin.com/in/hongquan0312/) |
 | 🐙 GitHub | [github.com/duong-hong-quan](https://github.com/duong-hong-quan) |
 | 📞 Phone | [0366 967 857](tel:+84366967857) |
